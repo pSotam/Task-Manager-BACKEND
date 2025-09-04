@@ -1,0 +1,29 @@
+Crie um programa em Python que simule um sistema de gerenciamento de tarefas com as seguintes funcionalidades:
+
+Cadastro de tarefas
+
+    Cada tarefa deve ter:
+
+        id (gerado automaticamente e único)
+
+        descrição
+
+        prioridade (alta, média, baixa)
+
+        prazo (data no formato dd/mm/yyyy)
+
+        status (pendente, em andamento, concluída)
+
+Exibir tarefas
+
+    Mostrar todas as tarefas ordenadas:
+
+        Primeiro por prioridade (alta → média → baixa)
+
+        Depois por prazo (mais próximo primeiro).
+
+Atualizar tarefa
+
+    Mudar o status ou editar a descrição/prazo/prioridade.
+
+Excluir tarefa
